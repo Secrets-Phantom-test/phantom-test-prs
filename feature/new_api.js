@@ -1,0 +1,1 @@
+const key = 'AKIAPHANTOMTEST00007PR';
